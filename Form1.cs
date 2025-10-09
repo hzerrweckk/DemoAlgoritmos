@@ -101,5 +101,10 @@ namespace DemoAlgoritmos
         {
 
         }
+        private void label2_Click(object sender, EventArgs e)
+        {
+            // vacío: sólo para desbloquear el diseñador
+        }
+
     }
 }
