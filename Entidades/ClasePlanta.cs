@@ -10,15 +10,17 @@ namespace DemoAlgoritmos.Entidades
 {
     public class ClasePlanta
     {
-        public long? id { get; set; }
-        public string nombre { get; set; }
-        public string tipoPlanta { get; set; }
-
-        public ClasePlanta(ClasePlanta planta)
+        public ClasePlanta()
         {
-            id = planta.id;
-            nombre = planta.nombre;
-            tipoPlanta = planta.tipoPlanta;
+        }
+        public List<int> GenerarValores(int n)
+        {
+            List<int> listaSalida = new List<int>();
+            for (int i = 0; i < n; i++)
+            {
+                listaSalida.Add(5*(i + 1));
+            }
+            return listaSalida;
         }
 
     }
